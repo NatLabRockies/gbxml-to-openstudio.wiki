@@ -15,5 +15,5 @@ Integration testing is currently done from the `test/regression` directory (see 
 
 > Regression testing verifies that modifications have not caused unintended effects.
 
-See the [README](test/regression).
+See the `test/regression/README`.
 
