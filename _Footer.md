@@ -1,1 +1,0 @@
-Software Engineering Body of Knowledge (SWEBOK), http://www.swebok.org
