@@ -1,5 +1,3 @@
-# Developer Documentation
-
 ## Testing
 
 ### Unit
